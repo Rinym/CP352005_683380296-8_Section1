@@ -47,8 +47,8 @@
 
 | Code | Assignment Topic | Submitted Files | Status | Link |
 |:---:|:---|:---:|:---:|:---:|
-| ASS01 | Introduction to Network Topology | PDF / PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS01/) |
-| ASS02 | Subnetting & Router Configuration | PDF, PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS02/) |
+| ASS01 | Networks that I Know in My Daily Life and My Dream Network | PDF | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS01/) |
+| ASS02 | Sample Topology & Observations | PDF,PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS02/) |
 | ASS03 | Switching & VLANs | - | ⚪ Not Started | - |
 
 ### ୨୧ 2. Laboratory 🧪
