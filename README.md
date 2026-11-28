@@ -32,8 +32,8 @@
 
 | หมวดหมู่ | ความคืบหน้า |
 |:---|:---:|
-| 📝 Assignments | 1 / 3 Completed |
-| 🧪 Laboratory | 0 / 2 Completed |
+| 📝 Assignments | 1 / 2 Completed |
+| 🧪 Laboratory | 0 / 0 Completed |
 | 🏅 Certificates | 0 Completed |
 ---
 
@@ -45,14 +45,14 @@
 |:---:|:---|:---:|:---:|:---:|
 | ASS01 | Networks that I Know in My Daily Life and My Dream Network | PDF | 🟢 **Completed** | [📂 View](./ASSIGNMENTS/ASS01/) |
 | ASS02 | Sample Topology & Observations | PDF,PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS02/) |
-| ASS03 | Switching & VLANs | - | ⚪ Not Started | - |
+| ASS03 | - | - | ⚪ Not Started | - |
 
 ### ୨୧ 2. Laboratory 🧪
 
 | Code | Laboratory Topic | Submitted Files | Status | Link |
 |:---:|:---|:---:|:---:|:---:|
-| LAB01 | Basic Packet Tracer & Cable Types | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB01/) |
-| LAB02 | IP Addressing & Configuration | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB02/) |
+| LAB01 | - | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB01/) |
+| LAB02 | - | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB02/) |
 
 ### ୨୧ 3. Certificates 🏅
 
