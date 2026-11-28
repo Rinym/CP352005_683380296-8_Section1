@@ -31,13 +31,13 @@
 
 | หมวดหมู่ | ความคืบหน้า |
 |:---|:---:|
-| 📝 Assignments | 1 / 3 Completed |
+| 📝 Assignments | 0 / 3 Completed |
 | 🧪 Laboratory | 0 / 2 Completed |
-| 🏅 Certificates | 1 Completed |
+| 🏅 Certificates | 0 Completed |
 
 **Overall Assignment & Lab Progress**
 
-`20%` — 1 of 5 tasks completed
+`0%` — 0 of 5 tasks completed
 
 ---
 
