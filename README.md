@@ -19,6 +19,7 @@
 | รายละเอียด | ข้อมูล |
 |:---|:---|
 | 👩🏻‍💻 **Name** | ธัญภัทร ตังตระกูล |
+| 🪪 **Student id** | 683380296-8 |
 | 🎓 **Course** | CP352005 Computer Networks |
 | 🏫 **Section** | Section 1 |
 | 📧 **University Email** | thanaphat.thu@kkumail.com |
@@ -31,14 +32,9 @@
 
 | หมวดหมู่ | ความคืบหน้า |
 |:---|:---:|
-| 📝 Assignments | 0 / 3 Completed |
+| 📝 Assignments | 1 / 3 Completed |
 | 🧪 Laboratory | 0 / 2 Completed |
 | 🏅 Certificates | 0 Completed |
-
-**Overall Assignment & Lab Progress**
-
-`0%` — 0 of 5 tasks completed
-
 ---
 
 ## 📚 Submission Tracking
@@ -47,7 +43,7 @@
 
 | Code | Assignment Topic | Submitted Files | Status | Link |
 |:---:|:---|:---:|:---:|:---:|
-| ASS01 | Networks that I Know in My Daily Life and My Dream Network | PDF | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS01/) |
+| ASS01 | Networks that I Know in My Daily Life and My Dream Network | PDF | 🟢 **Completed** | [📂 View](./ASSIGNMENTS/ASS01/) |
 | ASS02 | Sample Topology & Observations | PDF,PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS02/) |
 | ASS03 | Switching & VLANs | - | ⚪ Not Started | - |
 
