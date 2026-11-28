@@ -48,7 +48,7 @@
 | Code | Assignment Topic | Submitted Files | Status | Link |
 |:---:|:---|:---:|:---:|:---:|
 | ASS01 | Introduction to Network Topology | PDF / PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS01/) |
-| ASS02 | Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [📂 View](./ASSIGNMENTS/ASS02/) |
+| ASS02 | Subnetting & Router Configuration | PDF, PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS02/) |
 | ASS03 | Switching & VLANs | - | ⚪ Not Started | - |
 
 ### ୨୧ 2. Laboratory 🧪
@@ -62,7 +62,7 @@
 
 | No. | Course / Certificate | Issued By | Status | Document |
 |:---:|:---|:---|:---:|:---:|
-| 01 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [📜 View Certificate](./CERTIFICATE/) |
+| 01 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟡 Pending | [📜 View Certificate](./CERTIFICATE/) |
 
 ---
 
