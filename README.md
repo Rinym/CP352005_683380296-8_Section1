@@ -1,0 +1,131 @@
+# 🌷 CP352005 | Computer Networks 🌐
+
+<div align="center">
+
+### ୨୧ Welcome to My Networking Journey! ୨୧
+
+*Learning • Connecting • Exploring the Digital World*
+
+<img src="https://img.shields.io/badge/COURSE-CP352005-ffb6c9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SECTION-01-d8b4e2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/UNIVERSITY-KKU-a8d8ea?style=for-the-badge" />
+
+</div>
+
+---
+
+## 🎀 Student Information
+
+| รายละเอียด | ข้อมูล |
+|:---|:---|
+| 👩🏻‍💻 **Name** | ธัญภัทร ตังตระกูล |
+| 🎓 **Course** | CP352005 Computer Networks |
+| 🏫 **Section** | Section 1 |
+| 📧 **University Email** | thanaphat.thu@kkumail.com |
+
+---
+
+## 📊 My Learning Progress
+
+ติดตามความคืบหน้าการเรียนและการส่งงานในรายวิชา Computer Networks
+
+| หมวดหมู่ | ความคืบหน้า |
+|:---|:---:|
+| 📝 Assignments | 1 / 3 Completed |
+| 🧪 Laboratory | 0 / 2 Completed |
+| 🏅 Certificates | 1 Completed |
+
+**Overall Assignment & Lab Progress**
+
+`20%` — 1 of 5 tasks completed
+
+---
+
+## 📚 Submission Tracking
+
+### ୨୧ 1. Assignments 📝
+
+| Code | Assignment Topic | Submitted Files | Status | Link |
+|:---:|:---|:---:|:---:|:---:|
+| ASS01 | Introduction to Network Topology | PDF / PKT | 🟡 Pending | [📂 View](./ASSIGNMENTS/ASS01/) |
+| ASS02 | Subnetting & Router Configuration | PDF, PKT | 🟢 Completed | [📂 View](./ASSIGNMENTS/ASS02/) |
+| ASS03 | Switching & VLANs | - | ⚪ Not Started | - |
+
+### ୨୧ 2. Laboratory 🧪
+
+| Code | Laboratory Topic | Submitted Files | Status | Link |
+|:---:|:---|:---:|:---:|:---:|
+| LAB01 | Basic Packet Tracer & Cable Types | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB01/) |
+| LAB02 | IP Addressing & Configuration | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB02/) |
+
+### ୨୧ 3. Certificates 🏅
+
+| No. | Course / Certificate | Issued By | Status | Document |
+|:---:|:---|:---|:---:|:---:|
+| 01 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [📜 View Certificate](./CERTIFICATE/) |
+
+---
+
+## 📂 Repository Structure
+
+```text
+CP352005/
+│
+├── 📁 ASSIGNMENTS/
+│   ├── 📁 ASS01/
+│   ├── 📁 ASS02/
+│   └── 📁 ASS03/
+│
+├── 📁 LABORATORY/
+│   ├── 📁 LAB01/
+│   └── 📁 LAB02/
+│
+├── 📁 CERTIFICATE/
+│   └── CCNA_Certificate.pdf
+│
+└── 📄 README.md
+```
+
+---
+
+## 🎨 Submission Status Guide
+
+| Status | Meaning |
+|:---:|:---|
+| 🟢 **Completed** | ส่งงานเรียบร้อยแล้ว |
+| 🟡 **In Progress / Pending** | กำลังดำเนินการ / รอตรวจสอบ |
+| ⚪ **Not Started** | ยังไม่ได้เริ่มดำเนินการ |
+
+---
+
+## 💻 Technologies & Tools
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-049fd9?style=flat-square&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Networking-Computer%20Networks-ffb6c9?style=flat-square" />
+<img src="https://img.shields.io/badge/GitHub-Repository-333333?style=flat-square&logo=github&logoColor=white" />
+
+</div>
+
+---
+
+## 💌 Learning Notes
+
+> "Every connection starts with a single packet."
+
+พื้นที่เล็ก ๆ สำหรับรวบรวมผลงาน บันทึกการเรียนรู้ และพัฒนาความเข้าใจเกี่ยวกับระบบเครือข่ายคอมพิวเตอร์
+
+One step at a time, one network at a time. 🌷
+
+---
+
+<div align="center">
+
+### ♡ Thank you for visiting my repository! ♡
+
+*Made with love & curiosity* 🎀
+
+**CP352005 Computer Networks | KKU**
+
+</div>
