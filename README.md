@@ -19,6 +19,7 @@
 | รายละเอียด | ข้อมูล |
 |:---|:---|
 | 👩🏻‍💻 **Name** | ธัญภัทร ตังตระกูล |
+| 🪪 **Student id** | 683380296-8 |
 | 🎓 **Course** | CP352005 Computer Networks |
 | 🏫 **Section** | Section 1 |
 | 📧 **University Email** | thanaphat.thu@kkumail.com |
