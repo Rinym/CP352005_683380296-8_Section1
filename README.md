@@ -51,7 +51,7 @@
 
 | Code | Laboratory Topic | Submitted Files | Status | Link |
 |:---:|:---|:---:|:---:|:---:|
-| LAB01 | - | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB01/) |
+| LAB01 | Sample Topology & Observations | PDF,PKT | 🟢 **Completed** | [📂 View](./LABORATORY/LAB01/) |
 | LAB02 | - | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB02/) |
 
 ### ୨୧ 3. Certificates 🏅
