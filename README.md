@@ -33,7 +33,7 @@
 | หมวดหมู่ | ความคืบหน้า |
 |:---|:---:|
 | 📝 Assignments | 2 / 2 Completed |
-| 🧪 Laboratory | 0 / 0 Completed |
+| 🧪 Laboratory | 1 / 1 Completed |
 | 🏅 Certificates | 0 Completed |
 ---
 
