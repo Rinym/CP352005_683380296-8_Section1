@@ -58,7 +58,7 @@
 
 | No. | Course / Certificate | Issued By | Status | Document |
 |:---:|:---|:---|:---:|:---:|
-| 01 | Pre1 Computer Networks 2/26 - Getting Started with Cisco Packet Tracer | Cisco Networking Academy | 🟢 **Completed** | [📜 View Certificate](./CERTIFICATE/) |
+| 01 | Pre1 Computer Networks 2/26 - Getting Started with Cisco Packet Tracer | Cisco Networking Academy | 🟢 **Completed** | [📜 View Certificate](./CERTIFICATE/Getting_Started_with_Cisco_Packet_Tracer_certificate_thanaphat-thu-kkumail-com_19611f31-fa04-4f94-a62e-4d15c51c6d6f) |
 | 02 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟡 Pending | [📜 View Certificate](./CERTIFICATE/) |
 
 ---
