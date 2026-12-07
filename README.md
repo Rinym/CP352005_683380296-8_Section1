@@ -34,7 +34,7 @@
 |:---|:---:|
 | 📝 Assignments | 2 / 2 Completed |
 | 🧪 Laboratory | 1 / 1 Completed |
-| 🏅 Certificates | 0 Completed |
+| 🏅 Certificates | 1 / 1 Completed |
 ---
 
 ## 📚 Submission Tracking
