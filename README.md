@@ -58,7 +58,8 @@
 
 | No. | Course / Certificate | Issued By | Status | Document |
 |:---:|:---|:---|:---:|:---:|
-| 01 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟡 Pending | [📜 View Certificate](./CERTIFICATE/) |
+| 01 | Pre1 Computer Networks 2/26 - Getting Started with Cisco Packet Tracer | Cisco Networking Academy | 🟢 **Completed** | [📜 View Certificate](./CERTIFICATE/) |
+| 02 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟡 Pending | [📜 View Certificate](./CERTIFICATE/) |
 
 ---
 
