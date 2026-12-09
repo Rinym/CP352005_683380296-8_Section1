@@ -33,7 +33,7 @@
 | หมวดหมู่ | ความคืบหน้า |
 |:---|:---:|
 | 📝 Assignments | 2 / 2 Completed |
-| 🧪 Laboratory | 1 / 1 Completed |
+| 🧪 Laboratory | 2 / 2 Completed |
 | 🏅 Certificates | 1 / 1 Completed |
 ---
 
@@ -52,7 +52,7 @@
 | Code | Laboratory Topic | Submitted Files | Status | Link |
 |:---:|:---|:---:|:---:|:---:|
 | LAB01 | Sample Topology & Observations | PDF,PKT | 🟢 **Completed** | [📂 View](./LABORATORY/LAB01/) |
-| LAB02 | - | - | ⚪ Not Started | [📂 View](./LABORATORY/LAB02/) |
+| LAB02 | Secure & Scalable VLAN Design | PDF,PKT | 🟢 **Completed** | [📂 View](./LABORATORY/LAB02/) |
 
 ### ୨୧ 3. Certificates 🏅
 
