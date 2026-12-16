@@ -32,7 +32,7 @@
 
 | หมวดหมู่ | ความคืบหน้า |
 |:---|:---:|
-| 📝 Assignments | 2 / 2 Completed |
+| 📝 Assignments | 3 / 3 Completed |
 | 🧪 Laboratory | 2 / 2 Completed |
 | 🏅 Certificates | 1 / 1 Completed |
 ---
@@ -45,7 +45,7 @@
 |:---:|:---|:---:|:---:|:---:|
 | ASS01 | Networks that I Know in My Daily Life and My Dream Network | PDF | 🟢 **Completed** | [📂 View](./ASSIGNMENTS/ASS01/) |
 | ASS02 | Sample Topology & Observations | PDF,PKT | 🟢 **Completed** | [📂 View](./ASSIGNMENTS/ASS02/) |
-| ASS03 | - | - | ⚪ Not Started | - |
+| ASS03 | Build a not-simple network | PDF,PKT | 🟢 **Completed** | [📂 View](./ASSIGNMENTS/ASS03/) |
 
 ### ୨୧ 2. Laboratory 🧪
 
