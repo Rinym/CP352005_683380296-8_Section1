@@ -33,7 +33,7 @@
 | หมวดหมู่ | ความคืบหน้า |
 |:---|:---:|
 | 📝 Assignments | 3 / 3 Completed |
-| 🧪 Laboratory | 2 / 2 Completed |
+| 🧪 Laboratory | 3 / 3 Completed |
 | 🏅 Certificates | 1 / 1 Completed |
 ---
 
@@ -53,6 +53,7 @@
 |:---:|:---|:---:|:---:|:---:|
 | LAB01 | Sample Topology & Observations | PDF,PKT | 🟢 **Completed** | [📂 View](./LABORATORY/LAB01/) |
 | LAB02 | Secure & Scalable VLAN Design | PDF,PKT | 🟢 **Completed** | [📂 View](./LABORATORY/LAB02/) |
+| LAB03 | MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | PDF | 🟢 **Completed** | [📂 View](./LABORATORY/LAB03/) |
 
 ### ୨୧ 3. Certificates 🏅
 
